@@ -2,9 +2,10 @@ package package1;
 
 public class Arithmetic
 { 
+	protected int c;
 	public int sum(int a, int b)
 	{
-		int c=a+b;
+		c=a+b;
 		System.out.println("sum of two digit is:" +c);
 		return c;
 	}
